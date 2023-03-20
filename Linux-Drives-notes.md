@@ -1,5 +1,5 @@
 cons of mbr:
-only holds up to four disks
+only holds up to four partitions
 ,holds up to 2 terabytes of data
 
 order of disks goes by: sda, sdb, sdc, .....
