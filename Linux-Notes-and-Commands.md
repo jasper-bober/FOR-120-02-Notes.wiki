@@ -61,6 +61,8 @@ fdisk -l /dev/(disk name): lists info about a specific disk
 
 sudo ______ : uses said command with the permissions of a root user 
 
+mkfs /dev/____ : make a file system for a partition 
+
 the number beside each file is called "hard link" 
 shortcut in linux is called a simple link 
 hard link is a link to the file, creates a pointer to the original, saves space 
