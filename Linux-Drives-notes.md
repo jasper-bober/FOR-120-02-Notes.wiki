@@ -8,3 +8,7 @@ within the disks, the number of partitions are represented with numbers:
 ex: 
 sda 1, sda 2 (both partitions being from the disk sda and the numbers being the different partitions.
 
+disk creation: 
+- hdx : ide disk 
+- sdx : scsi/sata disk 
+- nvdx : NVMe disk 
