@@ -55,6 +55,12 @@ last modified time
 
 chmod u+x : change permissions for the user to add ___ (execute for the example)
 
+lsblk: lists info of disk info and the partitions in disks 
+
+fdisk -l /dev/(disk name): lists info about a specific disk 
+
+sudo ______ : uses said command with the permissions of a root user 
+
 the number beside each file is called "hard link" 
 shortcut in linux is called a simple link 
 hard link is a link to the file, creates a pointer to the original, saves space 
@@ -73,6 +79,9 @@ shell script:
 sh. = shell script, will appear green 
 #!/bin/sh : signature to show it is shell script 
 ./ [shell script name] :will execute the shell script 
+
+disk creation: 
+
 
 keyboard commands: 
 tab- autofill commands to complete
