@@ -49,7 +49,7 @@ u = user/owner (first group of "rwx")
 g = group (second group of "rwx")
 o = others (third group of "rwx")
 $ = regular user 
-# = root user?? (admin)
+"#" = root user?? (admin)
 first name listed is the owner, second is the group 
 last modified time 
 
