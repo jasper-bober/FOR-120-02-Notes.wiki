@@ -65,6 +65,10 @@ mkfs /dev/____ : make a file system for a partition
 
 sudo chown -R user1:user1 _____: changes user permissions to root to user 1 
 
+sudo umount /dev/sd__: unmounts the current mounted volume 
+
+sudo mount -o ro,noatime: mounts the volume to chnage the permissions to be only read
+
 the number beside each file is called "hard link" 
 shortcut in linux is called a simple link 
 hard link is a link to the file, creates a pointer to the original, saves space 
