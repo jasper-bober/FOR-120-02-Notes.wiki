@@ -12,3 +12,8 @@ disk creation:
 - hdx : ide disk 
 - sdx : scsi/sata disk 
 - nvdx : NVMe disk 
+
+1. create partitioning scheme
+2. create partitions 
+3. Add file system to partitions 
+4. mount the partition (now its called volume)
