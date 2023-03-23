@@ -23,3 +23,13 @@ Mounting:
 1. create mounting directory (mkdir ___)
 2. mount the partition (sudo mount /dev/sd_ [name of direcotry]/)
 3. change permissions 
+
+Create dd image using dd
+
+- sudo dd if=/dev/sd__ of=___.dd : creates image file of a volume
+- sudo dd if=/dev/sd__ of=___.dd conv=noerror : creates the image file without worrying about corrupted sectors stopping the copying process, skips corrupted files 
+- sudo dd if=/dev/sd__ of=___.dd conv=noerror: creates the image file without worrying about corrupted sectors stopping the copying process,, fills image file's corrupted files with zeros as placeholders 
+
+
+sha1sum ______ : sha1 hash 
+md5sum _____ : md5 hash 
