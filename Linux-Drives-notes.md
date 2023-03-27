@@ -32,3 +32,15 @@ Create dd image using dd
 (add on: bs=1MB to make copying faster)
 - sha1sum ______ : sha1 hash 
 - md5sum _____ : md5 hash 
+
+Partitioning Schemes:
+- GPT
+-MBR (DoS)
+
+Empty Disk -->
+1. Create a partitioning scheme
+2. create a partition 
+3. add a file system to the partition 
+
+the file system is used as a map to where the files are located in the sectors
+
