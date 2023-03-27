@@ -41,6 +41,13 @@ Empty Disk -->
 1. Create a partitioning scheme
 2. create a partition 
 3. add a file system to the partition 
+4. Mount the partition --> partition is now a volume 
 
 the file system is used as a map to where the files are located in the sectors
 
+format the partition? --> putting a new file system to the partition 
+
+
+/dev/zer : writes the partition as all zeros
+/dev/random: writes the partition with random data 
+/dev/urandom: ^
