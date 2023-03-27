@@ -48,6 +48,6 @@ the file system is used as a map to where the files are located in the sectors
 format the partition? --> putting a new file system to the partition 
 
 
-/dev/zer : writes the partition as all zeros
-/dev/random: writes the partition with random data 
-/dev/urandom: ^
+- /dev/zero : writes the partition as all zeros
+- /dev/random: writes the partition with random data 
+- /dev/urandom: ^
