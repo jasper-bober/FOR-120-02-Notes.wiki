@@ -18,6 +18,10 @@ disk creation:
 3. Add file system to partitions 
 4. mount the partition (now its called volume)
 
+When creating a file 
+1. for the first partition on the disk, press n ( if not the first partition, go to step 2)
+2. press o and input the appropriate terms
+3. press w to save the newly created partition  
 
 Mounting:
 1. create mounting directory (mkdir ___)
@@ -36,12 +40,6 @@ Create dd image using dd
 Partitioning Schemes:
 - GPT
 -MBR (DoS)
-
-Empty Disk -->
-1. Create a partitioning scheme
-2. create a partition 
-3. add a file system to the partition 
-4. Mount the partition --> partition is now a volume 
 
 the file system is used as a map to where the files are located in the sectors
 
