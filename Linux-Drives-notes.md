@@ -19,8 +19,8 @@ disk creation:
 4. mount the partition (now its called volume)
 
 When creating a file 
-1. for the first partition on the disk, press n ( if not the first partition, go to step 2)
-2. press o and input the appropriate terms
+1. for the first partition on the disk, press o ( if not the first partition, go to step 2)
+2. press n and input the appropriate terms
 3. press w to save the newly created partition  
 
 Mounting:
