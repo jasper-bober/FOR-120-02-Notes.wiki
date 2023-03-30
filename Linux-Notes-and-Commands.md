@@ -57,7 +57,7 @@ chmod u+x : change permissions for the user to add ___ (execute for the example)
 
 lsblk: lists info of disk info and the partitions in disks 
 
-fdisk -l /dev/(disk name): lists info about a specific disk 
+fdisk -l /dev/(disk name): lists info about a specific disk, lists disk identifier, blocks, id, start and end sectors, and more. 
 
 sudo ______ : uses said command with the permissions of a root user 
 
