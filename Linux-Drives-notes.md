@@ -49,3 +49,12 @@ format the partition? --> putting a new file system to the partition
 - /dev/zero : writes the partition as all zeros
 - /dev/random: writes the partition with random data 
 - /dev/urandom: ^
+
+imaging:
+- sudo dd if=/dev/sd_ of=image.dd
+
+Restoring:
+sudo dd if=image.dd of=/dev/sd_
+
+Cloning:
+sudo dd if=/dev/sd_ of=/dev/sd_
