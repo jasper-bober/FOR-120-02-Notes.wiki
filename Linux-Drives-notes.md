@@ -58,3 +58,7 @@ sudo dd if=image.dd of=/dev/sd_
 
 Cloning:
 sudo dd if=/dev/sd_ of=/dev/sd_
+
+imaging vs cloning:
+- a clone is a replica and both the clone and input are a disk (can clone one disk per disk)
+- the image lives inside a disk and the input is a disk while the output is an image (can have more than one image in a disk)
