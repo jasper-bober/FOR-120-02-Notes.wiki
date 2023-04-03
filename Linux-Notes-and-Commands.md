@@ -84,17 +84,16 @@ sudo su - change user to root user
 su user 1 - go back to user 1 
 
 shell script: 
-sh. = shell script, will appear green 
-#!/bin/sh : signature to show it is shell script 
-./ [shell script name] :will execute the shell script 
-
-disk creation: 
+* sh. = shell script, will appear green 
+* #!/bin/sh : signature to show it is shell script 
+* ./ [shell script name] :will execute the shell script 
 
 
 keyboard commands: 
-tab- autofill commands to complete
-crtl c - cancel any command and return to an empty command prompt
+* tab- autofill commands to complete
+* crtl c - cancel any command and return to an empty command prompt
 
 netcat:
-nc -l [board number] : for server 
+* nc -l [board number] : for server 
+* ip -br a : to get ip for connection???
 
