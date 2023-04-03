@@ -76,12 +76,13 @@ hard link is a link to the file, creates a pointer to the original, saves space
 when the last hard link is deleted, the original file is deleted clear
 
 relative: relative to the current working directory
+
 absolute: can be types from anywhere in the directories 
 
-cd .. : go back "one step" in the directories 
+* cd .. : go back "one step" in the directories 
 (can stack to get to the path needed " cd ../../../../etc " )./
-sudo su - change user to root user 
-su user 1 - go back to user 1 
+* sudo su - change user to root user 
+* su user 1 - go back to user 1 
 
 shell script: 
 * sh. = shell script, will appear green 
