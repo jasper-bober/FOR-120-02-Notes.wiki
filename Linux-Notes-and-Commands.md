@@ -94,3 +94,7 @@ disk creation:
 keyboard commands: 
 tab- autofill commands to complete
 crtl c - cancel any command and return to an empty command prompt
+
+netcat:
+nc -l [board number] : for server 
+
