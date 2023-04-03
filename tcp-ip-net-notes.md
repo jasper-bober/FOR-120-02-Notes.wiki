@@ -1,5 +1,5 @@
 protocols in transport layer 
-1. TCP (connection orientated)
+1. TCP (connection orientated, cares about everything getting to the intended location in the order it send in)
 2. UDP (connection less, cares about speed of the connection not about how many of the packets get there)
 
 example used in class:
