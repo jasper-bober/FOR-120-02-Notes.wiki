@@ -96,5 +96,6 @@ keyboard commands:
 
 netcat:
 * nc -l [board number] : for server 
-* ip -br a : to get ip for connection???
+* ip -br a : to get ip for connection
+* nc [ip address] {board number} : to start connection with server and start talking 
 
