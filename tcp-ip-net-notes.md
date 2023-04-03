@@ -4,3 +4,4 @@ protocols in transport layer
 
 example used in class:
 - email --> encoded into segments --> segments turn into packets 
+^ transport layer                      ^ Network layer
