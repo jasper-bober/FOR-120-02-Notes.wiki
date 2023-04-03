@@ -6,3 +6,7 @@ example used in class:
 - email --> encoded into segments --> segments turn into packets 
 
 ^ transport layer_____________________________^ Network layer
+
+private ip vs public ip
+- public IP: can be accessed by the public,
+- private IP: saftey, saves money from making all IPs public, can't be accessed from the public 
