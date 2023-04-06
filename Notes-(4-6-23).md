@@ -3,6 +3,7 @@
 3. go to "exclusion" section 
 4. add any folder to be excluded from it's protection
 5. download netcat for windows
+6. when in the netcat folder in files, type cmd to use netcat on windows
 
 in windows terminal:
 
