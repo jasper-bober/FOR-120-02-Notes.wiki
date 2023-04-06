@@ -8,7 +8,9 @@
 in windows terminal:
 
 nc.exe [ip address] [port number] : command to enter connection 
+
 nc.exe [ip address] [port number] > [file] : receiving file while entering a connection 
+
 nc.exe -l -p [portnumber) -e cmd.exe : making server while having the client open a command line when making the connection 
 
 password for windows vm: Passw0rd!
