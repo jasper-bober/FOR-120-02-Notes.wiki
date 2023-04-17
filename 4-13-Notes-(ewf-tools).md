@@ -3,7 +3,7 @@ ewf tools
 2. ewfinfo
 3. ewfacquire (will create an E01 image)
 4. ewfmount (will mount the e01/image file to a directory)__ sudo ewfmount [image name] [direcotry name]
-4. mount (will also mount)__ sudo mount -o ro,noatime,offset= [boot start x 512] [directory name]/ewf1 [new directory name]
+4. ^mount (will also mount)__ sudo mount -o ro,noatime,offset= [boot start x 512] [directory name]/ewf1 [new directory name]
 
 metadata includes:
 - case info 
